@@ -1,0 +1,34 @@
+#crear dos tuplas num1 y num2 y utilizar el metodo index para llamar y count para contar los elementos
+
+num1 = (2,3,4,4,8,4,5)
+num2 = (6,7,8,2,8,1,8)
+print("cuantras veces se repite el numero 4:",num1.count(4))
+print("cuantras veces se repite el numero 8:",num2.count(8))
+
+print("posicion del dato 4:",num1.index(4))
+print("posicion del dato 8:",num2.index(8))
+
+
+# lista
+
+nombres = list(["mauro,ezequiel"])
+print(nombres)
+
+# tuplas
+
+nombres = tuple(["alejo,tiago"])
+print(nombres)
+
+#Crear una tupla y convertirla en lista para editarla con el metodo que elijas y volver a convertirla en tupla
+
+tupla = ("futbol,voley,handball")
+
+lista = list (["futbol,voley,handball"])
+lista.append("tenis")
+print(lista)
+
+tupla_modificada = tuple(lista)
+print(tupla_modificada)
+
+
+
